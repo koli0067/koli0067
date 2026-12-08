@@ -1,7 +1,7 @@
-![logo](https://github.com/koli0067/koli0067/blob/main/Banner.png)
+![logo](https://github.com/koli0067/koli0067/blob/main/Full%20Stack%20Developer%20Workspace%20Banner.png)
 <h1 align="center">Hi 👋, I'm Koli</h1>
 
-  <h2 align="center">💻 Frontend Developer | Aspiring Full-Stack Developer</h2>
+  <h2 align="center">💻 Full-Stack Developer</h2>
 
 <p align="center">
   <i>"I build modern, responsive, and user-friendly web applications."</i>
@@ -11,11 +11,11 @@
 
 ## 👩‍💻 About Me
 
-**I'm a passionate Frontend Developer who enjoys building modern and responsive web applications.**
+****I'm a passionate Full Stack Developer who enjoys building modern and responsive web applications. I love creating user-friendly interfaces, developing functional backend systems, and turning ideas into practical digital solutions. I'm always eager to learn new technologies and improve my development skills.****
 
-- 💻 **Currently building:** Personal Frontend Projects
-- 🌱 **Currently learning:** Full-Stack Development & Next.js
-- 🎯 **Goal:** Become a Professional Full-Stack Developer
+- 💻 **Currently building:** Full-Stack Web Applications
+- 🌱 **Currently learning:** Exploring and Deepening My Knowledge of Full-Stack Development
+- 🎯 **Goal:** Become a Professional Software Developer
 - 📚 **Course:** Programming Hero
 - 🔧 **Version Control:** Git & GitHub
 - 💬 **Workflow:** Branching, Pushing, Pulling, Merging and Git workflows
@@ -49,9 +49,9 @@
 
 ## 🎯 My Goal
 
-**My goal is to become a skilled Full-Stack Developer who can build complete, scalable, and user-friendly web applications from frontend to backend.**
+**My goal is to become a skilled Software Developer who can build complete, scalable, and user-friendly applications from frontend to backend.**
 
-*I believe in continuous learning, writing clean code, and improving through real-world projects.*
+*I believe in continuous learning, writing clean and maintainable code, and improving through real-world projects.*
 
 ---
 
