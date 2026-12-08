@@ -33,6 +33,10 @@
 
 ![Tools Skills](https://skillicons.dev/icons?i=git,github,vscode)
 
+### Backend
+
+![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb,mongoose)
+
 ---
 
 ## 📌 What I'm Currently Doing
